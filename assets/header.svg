@@ -1,83 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Artem Mil1n — developer profile banner</title>
-  <desc id="desc">Dark blue and violet full-stack developer banner with a monogram, terminal prompt, and the words building useful things for the web.</desc>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Artem / Mil1n — Full-stack developer</title>
+  <desc id="desc">A pixel-art sunset over a mountain lake. A tiny cat watches from the shore.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080b14"/>
-      <stop offset="0.52" stop-color="#0d1830"/>
-      <stop offset="1" stop-color="#17112c"/>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#161737"/><stop offset=".54" stop-color="#77447f"/><stop offset=".75" stop-color="#ff866c"/><stop offset="1" stop-color="#38295f"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#28c7fa"/>
-      <stop offset="0.5" stop-color="#5f7cff"/>
-      <stop offset="1" stop-color="#b789f8"/>
+    <linearGradient id="shade">
+      <stop stop-color="#101127"/><stop offset=".36" stop-color="#101127" stop-opacity=".93"/><stop offset=".72" stop-color="#101127" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#2185f3" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#2185f3" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#b789f8" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#b789f8" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#8aa4d8" stroke-opacity="0.075" stroke-width="1"/>
-    </pattern>
-    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <clipPath id="clip">
-      <rect width="1200" height="360" rx="28"/>
-    </clipPath>
+    <path id="star" d="M-6 0H6M0-6V6" stroke="#fff1d2" stroke-width="3"/>
   </defs>
-
-  <g clip-path="url(#clip)">
-    <rect width="1200" height="360" fill="url(#bg)"/>
-    <rect width="1200" height="360" fill="url(#grid)"/>
-    <circle cx="145" cy="70" r="270" fill="url(#glowA)"/>
-    <circle cx="1110" cy="315" r="330" fill="url(#glowB)"/>
-
-    <path d="M760 18 C900 62 940 164 1182 116" fill="none" stroke="url(#accent)" stroke-opacity="0.22" stroke-width="2"/>
-    <path d="M710 342 C852 248 1000 310 1220 204" fill="none" stroke="url(#accent)" stroke-opacity="0.18" stroke-width="2"/>
-
-    <g transform="translate(92 72)">
-      <rect width="218" height="218" rx="48" fill="#0a1020" stroke="url(#accent)" stroke-width="2"/>
-      <rect x="12" y="12" width="194" height="194" rx="38" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
-      <path d="M54 154V66l55 62 55-62v88" fill="none" stroke="url(#accent)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="176" cy="42" r="6" fill="#b789f8"/>
-      <circle cx="42" cy="176" r="5" fill="#28c7fa"/>
-    </g>
-
-    <g transform="translate(366 76)">
-      <text x="0" y="28" fill="#89a6d6" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="4">DEVELOPER PROFILE</text>
-      <text x="0" y="98" fill="#f5f7ff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="62" font-weight="750" letter-spacing="1">ARTEM / MIL1N</text>
-      <rect x="0" y="124" width="690" height="4" rx="2" fill="url(#accent)"/>
-      <text x="0" y="174" fill="#c8d4ec" font-family="Consolas, Cascadia Code, monospace" font-size="24">&gt; building useful things for the web_</text>
-
-      <g transform="translate(0 205)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="600">
-        <rect width="132" height="36" rx="18" fill="#28c7fa" fill-opacity="0.10" stroke="#28c7fa" stroke-opacity="0.50"/>
-        <text x="66" y="23" fill="#82e3ff" text-anchor="middle">WEB APPS</text>
-
-        <rect x="146" width="100" height="36" rx="18" fill="#6881ff" fill-opacity="0.10" stroke="#6881ff" stroke-opacity="0.55"/>
-        <text x="196" y="23" fill="#a9b7ff" text-anchor="middle">APIS</text>
-
-        <rect x="260" width="164" height="36" rx="18" fill="#b789f8" fill-opacity="0.10" stroke="#b789f8" stroke-opacity="0.50"/>
-        <text x="342" y="23" fill="#dabdff" text-anchor="middle">GAME LOGIC</text>
-
-        <rect x="438" width="164" height="36" rx="18" fill="#78e6b4" fill-opacity="0.08" stroke="#78e6b4" stroke-opacity="0.42"/>
-        <text x="520" y="23" fill="#9bf0c8" text-anchor="middle">OPEN SOURCE</text>
-      </g>
-    </g>
-
-    <g opacity="0.6" fill="#b9c8e5">
-      <circle cx="1142" cy="58" r="3"/>
-      <circle cx="1094" cy="82" r="2"/>
-      <circle cx="1130" cy="105" r="2"/>
-      <circle cx="1064" cy="292" r="3"/>
-      <circle cx="1120" cy="274" r="2"/>
-    </g>
+  <path fill="url(#sky)" d="M0 0H1200V340H0z"/>
+  <g fill="#ffda91">
+    <circle cx="912" cy="169" r="95"/>
+    <path fill="#fa9876" d="M817 160h190v4H817zM817 181h190v7H817zM824 202h175v10H824z"/>
+    <path d="M648 76h4v4h-4zM800 103h4v4h-4zM954 35h4v4h-4zM1140 90h4v4h-4zM710 126h4v4h-4z"/>
   </g>
-
-  <rect x="1" y="1" width="1198" height="358" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+  <use href="#star" x="758" y="46"/><use href="#star" x="1060" y="69"/>
+  <g transform="scale(4)" shape-rendering="crispEdges">
+    <path fill="#704072" d="M0 62V40H174v4h8v4h10v-3h5v-3h6v4h4v3h6v3h5v3h6v3h12v-3h8v-4h5v-3h5v-3h12v-4h9v-5h25v26z"/>
+    <path fill="#382856" d="M0 63V31h162v5h7v4h5v4h4v3h5v3h7v4h6v2h5v2h8v2h7v3zM237 63v-3h10v-3h7v-3h6v-4h5v-5h6v-4h4v-3h4v-4h6v-4h7v-3h8v36z"/>
+    <path fill="#483369" d="M0 62h300v23H0z"/>
+    <path fill="#ff947f" d="M207 62h43v1h-43zM217 64h21v1h-21zM222 66h20v1h-20zM214 68h16v1h-16zM226 70h10v1h-10zM220 73h9v1h-9zM230 76h5v1h-5z"/>
+    <path fill="#191735" d="M0 54h166v4h11v5h9v3h9v3h9v2h-18v4h-17v6h62v-2h10v-3h10v-4h9v-3h18v-4h22v20H0z"/>
+    <path fill="#101127" d="M264 70V59h1v-3h1v-6h1v1h1v1h4v-1h1v-1h1v7h-1v2h1v3h1v6h4v-1h2v-3h2v4h-2v2z"/>
+    <path fill="#ffcf85" d="M266 54h1v1h-1zM270 54h1v1h-1z"/>
+  </g>
+  <path fill="url(#shade)" d="M0 0H1200V340H0z"/>
+  <g font-family="DejaVu Sans Mono, monospace">
+    <text x="68" y="87" fill="#ffb693" font-size="26" letter-spacing="4">HI, I'M ARTEM</text>
+    <text x="60" y="208" fill="#fff5df" font-weight="bold" font-size="134">Mil1n<tspan fill="#ff947f">_</tspan></text>
+    <text x="68" y="272" fill="#e1dcff" font-size="34">Full-stack developer</text>
+  </g>
 </svg>
