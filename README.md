@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="#bonus-stage"><img width="32%" src="./assets/play.svg" alt="Play the checkers puzzle"></a>
+  <a href="#user-content-bonus-stage"><img width="32%" src="./assets/play.svg" alt="Play the checkers puzzle"></a>
   <a href="https://github.com/Mil1n?tab=repositories"><img width="32%" src="./assets/repos.svg" alt="All repositories"></a>
   <a href="https://t.me/themil1n"><img width="32%" src="./assets/contact.svg" alt="Message Artem on Telegram"></a>
 </p>
