@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="720" height="288" viewBox="0 0 240 96" role="img" aria-labelledby="title description">
+  <title id="title">Mini Blog / Notes</title>
+  <desc id="description">Draft and publish Markdown with tags and optimistic updates.</desc>
+  <style>
+  text {font-family:Arial, Helvetica, sans-serif}
+  .label {font:bold 8.5px monospace;letter-spacing:1px;fill:#60ffdb}
+  .name {font-weight:700;letter-spacing:-.7px;fill:#fff}
+  .stack {fill:#dddff6}
+  .small {display:none}
+  @media (max-width:295px){
+    .small {display:inline}
+    .large {display:none}
+    .icon {transform:translate(146px,18px) scale(.82)}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .item {animation:hover 4.5s ease-in-out -2.2s infinite}
+  }
+  @keyframes hover{0%,100%{transform:translateY(-1px)}50%{transform:translateY(2px)}}
+  /* The README selects this fragment when the visitor prefers reduced motion. */
+  #still:target * {animation:none !important}
+</style>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop offset="0" stop-color="#0c1027"/>
+      <stop offset="0.5" stop-color="#171933"/>
+      <stop offset="1" stop-color="#123e55"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop offset="0" stop-color="#60ffdb" stop-opacity=".54"/>
+      <stop offset="0.5" stop-color="#60ffdb" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#60ffdb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="grid" x2="1" y2="0">
+      <stop offset="0" stop-color="#60ffdb" stop-opacity="0"/>
+      <stop offset="1" stop-color="#60ffdb" stop-opacity=".3"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="240" height="96" rx="8"/>
+    </clipPath>
+    <path id="star" d="M0 -4V4M-3 0H3" stroke="currentColor" stroke-width="1.5"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="240" height="96" fill="url(#bg)"/>
+    <ellipse cx="187" cy="48" rx="69" ry="64" fill="url(#light)"/>
+    <path stroke="url(#grid)" stroke-width=".55" fill="none" d="M75 0v67M87 0v67M99 0v67M111 0v67M123 0v67M135 0v67M147 0v67M159 0v67M171 0v67M183 0v67M195 0v67M207 0v67M219 0v67M231 0v67M70 7h170M70 19h170M70 31h170M70 43h170M70 55h170M70 67h170M68 67l-60 29M83 67l-53 29M98 67l-45 29M113 67l-38 29M128 67l-30 29M143 67l-23 29M158 67l-15 29M173 67l-8 29M188 67l0 29M203 67l7 29M218 67l15 29M233 67l22 29M248 67l30 29M263 67l37 29M278 67l45 29M64 72h176M60 81h180M56 93h184"/>
+    <path stroke="url(#grid)" stroke-width="1" d="M60 67h180"/>
+    <g color="#60ffdb">
+      <use href="#star" x="143" y="31"/>
+      <use href="#star" x="225" y="63"/>
+      <path fill="currentColor" d="M213 25h2v2h-2zM148 58h2v2h-2zM123 11h1v1h-1zM201 11h1v1h-1z"/>
+    </g>
+    <path d="M221 9h10v10m-11 1 11-11" stroke="#fff" stroke-width="1.6" fill="none" opacity=".8"/>
+    <ellipse cx="181" cy="76" rx="29" ry="4" fill="#06071b" opacity=".68"/>
+    <g class="icon" transform="translate(146 16) scale(.86)" shape-rendering="crispEdges">
+      <g class="item">
+        <path fill="#090c22" d="M6 21h4v-1h8v-1h8v-1h6v1h4v1h4v1h5v-1h4v-1h5v-1h4v-1h5v1h5v1h5v1h2v43h-12v1h-13v1h-2v1h-1v1h-1v1h-2v1h-9v-1h-3v-1h-1v-1h-3v-1h-22v-44z"/>
+        <path fill="#6467e0" d="M8 23h4v1h8v1h7v1h8v1h7v-1h7v-1h6v-1h7v-1h7v-1h3v39h-13v1h-13v1h-1v1h-1v1h-1v1h-8v-1h-2v-1h-2v-1h-2v-1h-21v-39z"/>
+        <path fill="#090c22" d="M10 16h3v-1h6v-1h9v1h6v1h2v1h1v1h2v1h2v1h1v-1h2v-1h2v-1h1v-1h2v-1h19v1h3v1h1v40h-11v1h-11v1h-2v1h-2v1h-1v1h-2v1h-2v1h-1v-1h-2v-1h-2v-1h-1v-1h-2v-1h-2v-1h-11v-1h-10v-41z"/>
+        <path fill="#aba9ff" d="M12 19h2v-1h5v-1h13v1h2v1h1v1h2v1h1v1h1v1h2v1h1v-1h2v-1h1v-1h1v-1h2v-1h1v-1h2v-1h9v1h9v37h-19v1h-2v1h-2v1h-2v1h-2v1h-2v1h-1v-1h-2v-1h-1v-1h-2v-1h-2v-1h-11v-1h-9v-36z"/>
+        <path fill="#e9eaff" d="M12 17h4v-1h6v-1h6v1h4v1h3v1h2v1h1v1h2v38h-2v-1h-1v-1h-3v-1h-1v-1h-3v-1h-3v-1h-15v-35z"/>
+        <path fill="#e9faff" d="M42 22h1v-1h2v-1h2v-1h2v-1h2v-1h2v-1h13v1h2v35h-15v1h-2v1h-3v1h-3v1h-2v1h-1v-35z"/>
+        <path fill="#b4cafd" d="M35 20h2v1h1v1h1v35h-1v-1h-2v-1h-1v-35zM42 22h2v-1h2v-1h2v-1h2v-1h1v4h-1v9h-1v8h-1v9h-1v5h-1v1h-2v1h-2v-33z"/>
+        <path fill="#8084b9" d="M16 23h12v2H16zM16 29h16v2H16zM16 34h13v2H16zM16 39h16v2H16zM16 44h10v2H16zM50 46h13v2H50z"/>
+        <path fill="#fb487c" d="M21 54h8v15l-4 -4 -4 4z"/>
+        <path fill="#090c22" d="M45 45v-2h1v-4h1v-4h1v-5h1v-4h1v-3h1v-1h1v-2h1v-1h1v-1h1v-2h1v-1h1v-1h1v-2h1v-1h1v-1h2v-1h2v-1h2v-1h2v-1h2v-1h2v-1h2v-1h2v-1h2v-1h1v4h-1v9h-1v5h-1v1h-1v1h-1v2h-1v1h-1v1h-1v1h3v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-6v1h-5v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1z"/>
+        <path fill="#399ac4" d="M51 35v-1h1v-2h1v-2h1v-3h1v-2h1v-2h1v-2h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-1h3v-1h1v-1h3v-1h1v-1h1v2h-1v6h-1v3h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h1v1h1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-2v1h-4v1h-5v1h-1z"/>
+        <path fill="#61f9ef" d="M48 40v-2h1v-3h1v-5h1v-3h1v-3h1v-1h1v-2h1v-1h1v-1h1v-1h1v-1h1v-1h1v-2h1v-1h1v-1h2v-1h1v-1h3v-1h1v-1h3v-1h1v-1h3v-1h-1v1h-1v2h-1v1h-1v1h-1v1h-1v2h-1v1h-1v1h-1v1h-1v2h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v2h-1v1h-1v2h-1v1h-1v2h-1v1h-1v2h-1v1zM57 31h1v-1h2v-1h1v-1h2v-1h1v-1h1v-1h2v-1h1v-1h1v-1h2v-1h1v-1h1v-1h-1v1h-1v2h-1v1h-1v1h-1v2h-1v1h-1v1h-2v1h-3v1h-3v1h-1z"/>
+        <path fill="#f3fff2" d="M52 28v-2h1v-3h1v-3h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h2v-1h2v-1h3v-1h2v-1h0v1h-2v1h-1v1h-1v1h-2v1h-1v1h-2v1h-1v1h-1v1h-2v1h-1v2h-1v1h-1v1h-1v1h-1v2h-1v1h-1v2h-1v1h-1v1z"/>
+        <path fill="#2396c6" d="M47 42h1v-2h1v-1h1v-2h1v-2h1v-1h1v-2h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-2h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h-1v2h-1v1h-1v1h-1v2h-1v1h-1v1h-1v2h-1v1h-1v1h-1v2h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v2h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1z"/>
+        <path fill="#40d1f6" d="M44 42h4v3h-4z"/>
+      </g>
+    </g>
+    <g class="large">
+      <text x="14" y="24" class="label">02 / WEB APP</text>
+      <text x="13" y="54" class="name" font-size="18">Mini Blog</text>
+      <text x="14" y="77" class="stack" font-size="10">React · TS · Prisma</text>
+    </g>
+    <g class="small">
+      <text x="13" y="29" class="label" style="font-size:13px">WEB APP</text>
+      <text x="12" y="56" class="name" font-size="23">Mini Blog</text>
+      <text x="13" y="80" class="stack" font-size="15">React · TS</text>
+    </g>
+  </g>
+  <rect x=".6" y=".6" width="238.8" height="94.8" rx="7.5" stroke="#60ffdb" stroke-opacity=".37" stroke-width="1.2" fill="none"/>
+</svg>

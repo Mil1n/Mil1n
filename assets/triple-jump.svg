@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="1440" height="492" viewBox="0 0 480 164" role="img" aria-labelledby="title description">
+  <title id="title">Stage clear!</title>
+  <desc id="description">White B jumps from b2 to d4, then f6, then h4, capturing c3, e5 and g5.</desc>
+  <style>
+  text {font-family:Arial, Helvetica, sans-serif;fill:white}
+  .coord {font:bold 8.5px monospace;fill:#c4c6ff;text-anchor:middle}
+  .key {font:bold 10px sans-serif;fill:#111030;text-anchor:middle}
+  .title {font-size:30px;font-weight:800;letter-spacing:-1px}
+  .caption {font-size:13px;fill:#dddff6}
+  .tag {font:bold 10px monospace;letter-spacing:1px;fill:#ffdc78}
+  @media (max-width:530px) {
+    .caption {font-size:16px}
+    .tag {font-size:13px}
+    .key {font-size:12px}
+  }
+
+  .playerB {transform:translate(108px,-36px)}
+  .enemy {opacity:0}
+  @media (prefers-reduced-motion:no-preference) {
+    .playerB {animation:jump 6s ease infinite}
+    .enemy {opacity:1}
+    .jump1 {animation:one 6s steps(1) infinite}
+    .jump2 {animation:two 6s steps(1) infinite}
+    .jump3 {animation:three 6s steps(1) infinite}
+  }
+  @keyframes jump {
+    0%,15% {transform:translate(0,0)}
+    25%,35% {transform:translate(36px,-36px)}
+    45%,55% {transform:translate(72px,-72px)}
+    65%,100% {transform:translate(108px,-36px)}
+  }
+  @keyframes one {0%{opacity:1}22%,100%{opacity:0}}
+  @keyframes two {0%{opacity:1}42%,100%{opacity:0}}
+  @keyframes three {0%{opacity:1}62%,100%{opacity:0}}
+  /* The README selects this fragment when the visitor prefers reduced motion. */
+  #still:target * {animation:none !important}
+  #still:target .enemy {opacity:0}
+</style>
+  <defs>
+    <linearGradient id="dusk" x2="1" y2=".18">
+      <stop offset="0" stop-color="#0c1027"/>
+      <stop offset="0.5" stop-color="#23224c"/>
+      <stop offset="1" stop-color="#442b74"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#6644ed" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#782dda" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame">
+      <rect width="480" height="164" rx="10"/>
+    </clipPath>
+    <g id="enemy">
+      <circle r="8" fill="#120b25"/>
+      <circle r="7" fill="#a51960"/>
+      <circle cy="-1" r="6.5" fill="#ff557d" stroke="#ffb28e" stroke-width=".75"/>
+      <circle cy="-1" r="4.25" fill="none" stroke="#d72a60" stroke-width="1.25"/>
+    </g>
+    <g id="white">
+      <circle r="8" fill="#08091d"/>
+      <circle r="7.5" fill="#21a7be"/>
+      <circle cy="-.7" r="7" fill="#eafffb" stroke="#66ffea" stroke-width="1"/>
+    </g>
+    <path id="star" d="M0 -3V3M-3 0H3" stroke="#fff9cb" stroke-width="1.4"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="480" height="164" fill="url(#dusk)"/>
+    <ellipse cx="273" cy="126" rx="216" ry="152" fill="url(#glow)"/>
+    <path stroke="#b287ff" opacity=".17" fill="none" d="M185 165l180 -128M224 165l141 -128M259 165l106 -128M302 165l63 -128M572 165L365 37M519 165L365 37M479 165L365 37M171 156h310M195 140h285M218 126h262M237 114h242M249 104h230"/>
+    <use href="#star" x="224" y="31"/>
+    <use href="#star" x="247" y="94"/>
+    <use href="#star" x="461" y="60"/>
+    <path fill="#fff" opacity=".6" d="M152 12h1v1h-1zM187 85h2v2h-2zM251 57h1v1h-1zM264 18h2v2h-2zM450 110h1v1h-1zM21 112h1v1h-1z"/>
+    <path fill="#ffcf54" d="M28 17h3v4h5v3h-3v2h1v4h-3v-2h-3v2h-3v-4h1v-1h-3v-4h5z"/>
+    <text x="44" y="28" class="tag">STAGE CLEAR</text>
+    <text x="22" y="74" class="title">Triple jump!</text>
+    <text x="23" y="108" style="fill:#6cf8ed;font: bold 16px monospace">b2 → d4 → f6 → h4</text>
+    <text x="23" y="139" class="caption">All three in a single turn.</text>
+    <g transform="translate(9 4) scale(.95)">
+      <rect x="291" y="7" width="150" height="150" rx="4" fill="#12162e" stroke="#847bd8"/>
+      <rect x="294" y="10" width="144" height="144" fill="#514986"/>
+      <path fill="#292650" d="M312 10h18v18h-18zM348 10h18v18h-18zM384 10h18v18h-18zM420 10h18v18h-18zM294 28h18v18h-18zM330 28h18v18h-18zM366 28h18v18h-18zM402 28h18v18h-18zM312 46h18v18h-18zM348 46h18v18h-18zM384 46h18v18h-18zM420 46h18v18h-18zM294 64h18v18h-18zM330 64h18v18h-18zM366 64h18v18h-18zM402 64h18v18h-18zM312 82h18v18h-18zM348 82h18v18h-18zM384 82h18v18h-18zM420 82h18v18h-18zM294 100h18v18h-18zM330 100h18v18h-18zM366 100h18v18h-18zM402 100h18v18h-18zM312 118h18v18h-18zM348 118h18v18h-18zM384 118h18v18h-18zM420 118h18v18h-18zM294 136h18v18h-18zM330 136h18v18h-18zM366 136h18v18h-18zM402 136h18v18h-18z"/>
+      <text class="coord" x="303" y="162">a</text>
+      <text class="coord" x="285" y="22">8</text>
+      <text class="coord" x="321" y="162">b</text>
+      <text class="coord" x="285" y="40">7</text>
+      <text class="coord" x="339" y="162">c</text>
+      <text class="coord" x="285" y="58">6</text>
+      <text class="coord" x="357" y="162">d</text>
+      <text class="coord" x="285" y="76">5</text>
+      <text class="coord" x="375" y="162">e</text>
+      <text class="coord" x="285" y="94">4</text>
+      <text class="coord" x="393" y="162">f</text>
+      <text class="coord" x="285" y="112">3</text>
+      <text class="coord" x="411" y="162">g</text>
+      <text class="coord" x="285" y="130">2</text>
+      <text class="coord" x="429" y="162">h</text>
+      <text class="coord" x="285" y="148">1</text>
+      <path d="M321 127l36 -36 36 -36 36 36" fill="none" stroke="#8ffbe9" stroke-width="2.5" stroke-dasharray="4 2" opacity=".8"/>
+      <use href="#enemy" transform="translate(339 109) scale(1)" class="enemy jump1"/>
+      <use href="#enemy" transform="translate(375 73) scale(1)" class="enemy jump2"/>
+      <use href="#enemy" transform="translate(411 73) scale(1)" class="enemy jump3"/>
+      <g class="playerA">
+        <use href="#white" transform="translate(393 91) scale(1)"/>
+        <text x="393" y="94" class="key">A</text>
+      </g>
+      <g class="playerB">
+        <use href="#white" transform="translate(321 127) scale(1)"/>
+        <text x="321" y="130" class="key">B</text>
+      </g>
+    </g>
+  </g>
+</svg>

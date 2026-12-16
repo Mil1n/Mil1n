@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="720" height="288" viewBox="0 0 240 96" role="img" aria-labelledby="title description">
+  <title id="title">URL Shortener</title>
+  <desc id="description">Test destinations and track clicks with a Python API.</desc>
+  <style>
+  text {font-family:Arial, Helvetica, sans-serif}
+  .label {font:bold 8.5px monospace;letter-spacing:1px;fill:#cba3ff}
+  .name {font-weight:700;letter-spacing:-.7px;fill:#fff}
+  .stack {fill:#dddff6}
+  .small {display:none}
+  @media (max-width:295px){
+    .small {display:inline}
+    .large {display:none}
+    .icon {transform:translate(146px,18px) scale(.82)}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .item {animation:hover 4.5s ease-in-out -3.3s infinite}
+  }
+  @keyframes hover{0%,100%{transform:translateY(-1px)}50%{transform:translateY(2px)}}
+  /* The README selects this fragment when the visitor prefers reduced motion. */
+  #still:target * {animation:none !important}
+</style>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop offset="0" stop-color="#0c1027"/>
+      <stop offset="0.5" stop-color="#171933"/>
+      <stop offset="1" stop-color="#3f2867"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop offset="0" stop-color="#cba3ff" stop-opacity=".54"/>
+      <stop offset="0.5" stop-color="#cba3ff" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#cba3ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="grid" x2="1" y2="0">
+      <stop offset="0" stop-color="#cba3ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#cba3ff" stop-opacity=".3"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="240" height="96" rx="8"/>
+    </clipPath>
+    <path id="star" d="M0 -4V4M-3 0H3" stroke="currentColor" stroke-width="1.5"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="240" height="96" fill="url(#bg)"/>
+    <ellipse cx="187" cy="48" rx="69" ry="64" fill="url(#light)"/>
+    <path stroke="url(#grid)" stroke-width=".55" fill="none" d="M75 0v67M87 0v67M99 0v67M111 0v67M123 0v67M135 0v67M147 0v67M159 0v67M171 0v67M183 0v67M195 0v67M207 0v67M219 0v67M231 0v67M70 7h170M70 19h170M70 31h170M70 43h170M70 55h170M70 67h170M68 67l-60 29M83 67l-53 29M98 67l-45 29M113 67l-38 29M128 67l-30 29M143 67l-23 29M158 67l-15 29M173 67l-8 29M188 67l0 29M203 67l7 29M218 67l15 29M233 67l22 29M248 67l30 29M263 67l37 29M278 67l45 29M64 72h176M60 81h180M56 93h184"/>
+    <path stroke="url(#grid)" stroke-width="1" d="M60 67h180"/>
+    <g color="#cba3ff">
+      <use href="#star" x="143" y="31"/>
+      <use href="#star" x="225" y="63"/>
+      <path fill="currentColor" d="M213 25h2v2h-2zM148 58h2v2h-2zM123 11h1v1h-1zM201 11h1v1h-1z"/>
+    </g>
+    <path d="M221 9h10v10m-11 1 11-11" stroke="#fff" stroke-width="1.6" fill="none" opacity=".8"/>
+    <ellipse cx="181" cy="76" rx="29" ry="4" fill="#06071b" opacity=".68"/>
+    <g class="icon" transform="translate(146 16) scale(.86)" shape-rendering="crispEdges">
+      <g class="item">
+        <path fill="#090c22" d="M46 49v10h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-15v-1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1h-2v-1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-14h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h12v1h1v1h1v1h2v1h1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v-2h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v4h1v1h2v1h1v1h1v1h2v1h4v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h-1v-2h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v1h1v1h1v1h1v1h1v1z"/>
+        <path fill="#090c22" d="M46 45v10h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-15v-1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1h-2v-1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-14h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h12v1h1v1h1v1h2v1h1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v-2h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v4h1v1h2v1h1v1h1v1h2v1h4v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h-1v-2h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v1h1v1h1v1h1v1h1v1z"/>
+        <path fill="#7a51cc" d="M43 50v7h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-12v-1h-1v-1h-1v-1h-2v-1h-1v-1h-1v-1h-1v-1h-1v-1h-2v-1h-1v-1h-1v-11h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h9v1h1v1h1v1h-1v1h-1v1h-2v1h-1v1h-2v-1h-3v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v7h1v1h1v1h1v1h1v1h2v1h1v1h1v1h7v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-4h1v-1h1v-2h1v-1h1v-1h1v1h1v1h1v1z"/>
+        <path fill="#c895ff" d="M43 46v7h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-12v-1h-1v-1h-1v-1h-2v-1h-1v-1h-1v-1h-1v-1h-1v-1h-2v-1h-1v-1h-1v-11h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h9v1h1v1h1v1h-1v1h-1v1h-2v1h-1v1h-2v-1h-3v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v7h1v1h1v1h1v1h1v1h2v1h1v1h1v1h7v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-4h1v-1h1v-2h1v-1h1v-1h1v1h1v1h1v1z"/>
+        <path fill="#ffedff" d="M26 33h-7v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h4v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h2v-1h1z"/>
+        <path fill="#090c22" d="M36 27v-10h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h15v1h1v1h1v1h1v1h1v1h1v1h2v1h1v1h1v1h1v1h1v1h1v1h1v14h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-12v-1h-1v-1h-1v-1h-2v-1h-1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-1h1v2h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-4h-1v-1h-2v-1h-1v-1h-1v-1h-2v-1h-4v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h1v2h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1z"/>
+        <path fill="#090c22" d="M36 23v-10h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h15v1h1v1h1v1h1v1h1v1h1v1h2v1h1v1h1v1h1v1h1v1h1v1h1v14h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-12v-1h-1v-1h-1v-1h-2v-1h-1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-1h1v2h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-4h-1v-1h-2v-1h-1v-1h-1v-1h-2v-1h-4v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h1v2h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1z"/>
+        <path fill="#237fc9" d="M39 26v-7h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h12v1h1v1h1v1h2v1h1v1h1v1h1v1h1v1h2v1h1v1h1v11h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-9v-1h-1v-1h-1v-1h1v-1h1v-1h2v-1h1v-1h2v1h3v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-7h-1v-1h-1v-1h-1v-1h-1v-1h-2v-1h-1v-1h-1v-1h-7v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v4h-1v1h-1v2h-1v1h-1v1h-1v-1h-1v-1h-1v-1z"/>
+        <path fill="#60eeff" d="M39 22v-7h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h12v1h1v1h1v1h2v1h1v1h1v1h1v1h1v1h2v1h1v1h1v11h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-9v-1h-1v-1h-1v-1h1v-1h1v-1h2v-1h1v-1h2v1h3v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-7h-1v-1h-1v-1h-1v-1h-1v-1h-2v-1h-1v-1h-1v-1h-7v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v4h-1v1h-1v2h-1v1h-1v1h-1v-1h-1v-1h-1v-1z"/>
+        <path fill="#deffff" d="M40 20v-5h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v2h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v2h-1v2h-1v1z"/>
+        <path fill="#090c22" d="M23 44h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v6h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-5z"/>
+        <path fill="#756ab5" d="M26 45h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v1h1v1h1v1h1v1h1v5h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v-2h-1v-1h-1v-1h-1v-2h-1v-1z"/>
+        <path fill="#ffffff" d="M26 44h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h2v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v1h1v1h1v1h1v1h1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1z"/>
+      </g>
+    </g>
+    <g class="large">
+      <text x="14" y="24" class="label">03 / BACKEND</text>
+      <text x="13" y="54" class="name" font-size="18">URL Shortener</text>
+      <text x="14" y="77" class="stack" font-size="10">Python · WSGI · SQLite</text>
+    </g>
+    <g class="small">
+      <text x="13" y="29" class="label" style="font-size:13px">BACKEND</text>
+      <text x="12" y="56" class="name" font-size="23">Short Links</text>
+      <text x="13" y="80" class="stack" font-size="15">Python</text>
+    </g>
+  </g>
+  <rect x=".6" y=".6" width="238.8" height="94.8" rx="7.5" stroke="#cba3ff" stroke-opacity=".37" stroke-width="1.2" fill="none"/>
+</svg>

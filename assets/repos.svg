@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="144" viewBox="0 0 150 36">
+  <title>REPOSITORIES</title>
+  <style>
+  text {font:bold 11.5px monospace;letter-spacing:.6px;text-anchor:middle;fill:#f7f5ff}
+  .small {display:none}
+  @media (max-width:170px) {
+    .large {display:none}
+    .small {display:inline;font-size:17px}
+  }
+</style>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop offset="0" stop-color="#202340"/>
+      <stop offset="1" stop-color="#10132c"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="149" height="35" rx="6" fill="url(#bg)" stroke="#49476a"/>
+  <g class="large" transform="translate(0 3)">
+    <path fill="#db99ff" d="M12 9h6v2h8v10H12z"/>
+    <path fill="#fae5ff" d="M13 13h14l-2 8H11z"/>
+    <text x="84" y="19">REPOSITORIES</text>
+  </g>
+  <text x="75" y="24" class="small">REPOS</text>
+</svg>

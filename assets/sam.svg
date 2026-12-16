@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="720" height="288" viewBox="0 0 240 96" role="img" aria-labelledby="title description">
+  <title id="title">Steam Achievement Manager</title>
+  <desc id="description">My Windows adaptation of Rick Gibbed’s open-source project.</desc>
+  <style>
+  text {font-family:Arial, Helvetica, sans-serif}
+  .label {font:bold 8.5px monospace;letter-spacing:1px;fill:#ffce6b}
+  .name {font-weight:700;letter-spacing:-.7px;fill:#fff}
+  .stack {fill:#dddff6}
+  .small {display:none}
+  @media (max-width:295px){
+    .small {display:inline}
+    .large {display:none}
+    .icon {transform:translate(146px,18px) scale(.82)}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .item {animation:hover 4.5s ease-in-out -4.4s infinite}
+  }
+  @keyframes hover{0%,100%{transform:translateY(-1px)}50%{transform:translateY(2px)}}
+  /* The README selects this fragment when the visitor prefers reduced motion. */
+  #still:target * {animation:none !important}
+</style>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop offset="0" stop-color="#0c1027"/>
+      <stop offset="0.5" stop-color="#171933"/>
+      <stop offset="1" stop-color="#522c38"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop offset="0" stop-color="#ffce6b" stop-opacity=".54"/>
+      <stop offset="0.5" stop-color="#ffce6b" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#ffce6b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="grid" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffce6b" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffce6b" stop-opacity=".3"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="240" height="96" rx="8"/>
+    </clipPath>
+    <path id="star" d="M0 -4V4M-3 0H3" stroke="currentColor" stroke-width="1.5"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="240" height="96" fill="url(#bg)"/>
+    <ellipse cx="187" cy="48" rx="69" ry="64" fill="url(#light)"/>
+    <path stroke="url(#grid)" stroke-width=".55" fill="none" d="M75 0v67M87 0v67M99 0v67M111 0v67M123 0v67M135 0v67M147 0v67M159 0v67M171 0v67M183 0v67M195 0v67M207 0v67M219 0v67M231 0v67M70 7h170M70 19h170M70 31h170M70 43h170M70 55h170M70 67h170M68 67l-60 29M83 67l-53 29M98 67l-45 29M113 67l-38 29M128 67l-30 29M143 67l-23 29M158 67l-15 29M173 67l-8 29M188 67l0 29M203 67l7 29M218 67l15 29M233 67l22 29M248 67l30 29M263 67l37 29M278 67l45 29M64 72h176M60 81h180M56 93h184"/>
+    <path stroke="url(#grid)" stroke-width="1" d="M60 67h180"/>
+    <g color="#ffce6b">
+      <use href="#star" x="143" y="31"/>
+      <use href="#star" x="225" y="63"/>
+      <path fill="currentColor" d="M213 25h2v2h-2zM148 58h2v2h-2zM123 11h1v1h-1zM201 11h1v1h-1z"/>
+    </g>
+    <path d="M221 9h10v10m-11 1 11-11" stroke="#fff" stroke-width="1.6" fill="none" opacity=".8"/>
+    <ellipse cx="181" cy="76" rx="29" ry="4" fill="#06071b" opacity=".68"/>
+    <g class="icon" transform="translate(146 16) scale(.86)" shape-rendering="crispEdges">
+      <g class="item">
+        <path fill="#090c22" d="M16 5h48v6h12v18h-4v7h-5v5h-9v3h-5v4h-6v8h9v4h6v11H18V60h6v-4h9v-8h-6v-4h-5v-3h-9v-5H8v-7H4V11h12z"/>
+        <path fill="#ff9839" d="M7 14h17v24H14v-5h-3v-6H7zM56 14h17v13h-4v6h-3v5H56zM34 41h12v16h8v4H26v-4h8z"/>
+        <path fill="#ffe078" d="M7 14h15v3H7zM58 14h15v3H58zM37 45h4v11h-4zM30 57h18v2H30z"/>
+        <path fill="#3e2535" d="M12 19h8v14h-3v-4h-3v-5h-2zM60 19h8v5h-2v5h-3v4h-3z"/>
+        <path fill="#090c22" d="M17 11h46v25H17z"/>
+        <path fill="#dd6823" d="M20 9h40v24h-3v6h-5v4h-5v3H33v-3h-5v-4h-5v-6h-3z"/>
+        <path fill="#ffb233" d="M21 12h34v20h-3v5h-5v4H33v-2h-5v-4h-4v-5h-3z"/>
+        <path fill="#ffdf59" d="M21 11h16v6h-7v15h-4v-5h-5zM18 7h44v5H18zM20 62h40v6H20z"/>
+        <path fill="#fff8cb" d="M18 7h30v2H18zM23 15h4v11h-4zM29 33h3v3h-3zM20 62h10v3H20z"/>
+        <path fill="#af472e" d="M19 12h42v2H19zM25 67h35v2H25zM37 22h2v-5h3v5h7v4h-3v3h-2v5h-4v-2h-2v2h-4v-6h-3v-6z"/>
+        <path fill="#fff795" d="M38 22h2v-5h2v5h6v2h-2v2h-3v2h1v3h-2v-2h-4v2h-2v-5h-2v-2h-2v-2z"/>
+        <path fill="#7b3348" d="M35 63h10v3h-10z"/>
+      </g>
+    </g>
+    <g class="large">
+      <text x="14" y="24" class="label">04 / STEAM TOOL</text>
+      <text x="13" y="54" class="name" font-size="18">SAM</text>
+      <text x="14" y="77" class="stack" font-size="10">C# · .NET · Windows</text>
+    </g>
+    <g class="small">
+      <text x="13" y="29" class="label" style="font-size:13px">STEAM TOOL</text>
+      <text x="12" y="56" class="name" font-size="23">SAM</text>
+      <text x="13" y="80" class="stack" font-size="15">C# · .NET</text>
+    </g>
+  </g>
+  <rect x=".6" y=".6" width="238.8" height="94.8" rx="7.5" stroke="#ffce6b" stroke-opacity=".37" stroke-width="1.2" fill="none"/>
+</svg>

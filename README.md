@@ -1,48 +1,76 @@
-![Artem / Mil1n — Full-stack developer](./assets/header.svg)
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-shift.svg#still">
+    <img src="./assets/night-shift.svg" alt="Mil1n — Full-stack developer. A fox codes high above a neon city.">
+  </picture>
+</p>
 
-I build web apps, browser games, and Windows tools. I like working through the whole problem, from how a move feels on the board to how the engine picks its reply.
+<p align="center">
+  <strong>Hey, I’m Artem.</strong> I build web apps, Windows tools, and a checkers engine that explains its moves.
+</p>
 
-[Browse my repositories](https://github.com/Mil1n?tab=repositories) · [Message me on Telegram](https://t.me/themil1n)
+<p align="center">
+  <a href="#bonus-stage"><img width="32%" src="./assets/play.svg" alt="Play the checkers puzzle"></a>
+  <a href="https://github.com/Mil1n?tab=repositories"><img width="32%" src="./assets/repos.svg" alt="All repositories"></a>
+  <a href="https://t.me/themil1n"><img width="32%" src="./assets/contact.svg" alt="Message Artem on Telegram"></a>
+</p>
 
-## Selected work
+<p align="center">
+  <a href="https://github.com/Mil1n/Checkers"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/checkers.svg#still">
+    <img width="48%" src="./assets/checkers.svg" alt="Checkers Grandmaster — Russian checkers engine in JavaScript"></picture></a>&nbsp;
+  <a href="https://github.com/Mil1n/Mini-Blog-Notes"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/notes.svg#still">
+    <img width="48%" src="./assets/notes.svg" alt="Mini Blog / Notes — Markdown publishing with React, TypeScript and Prisma"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Mil1n/URL-Shortener"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/links.svg#still">
+    <img width="48%" src="./assets/links.svg" alt="URL Shortener — Python and SQLite API for links and analytics"></picture></a>&nbsp;
+  <a href="https://github.com/Mil1n/SAM"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sam.svg#still">
+    <img width="48%" src="./assets/sam.svg" alt="Steam Achievement Manager — C# and .NET for Windows"></picture></a>
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mil1n/Mini-Blog-Notes">Mini Blog / Notes</a></h3>
-      <p>Write in Markdown, organize drafts with tags, and publish notes. Optimistic updates keep the interface responsive.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Express</code> <code>Prisma</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mil1n/URL-Shortener">URL Shortener</a></h3>
-      <p>Route visitors to different destinations for A/B tests, track clicks, and send events to webhooks.</p>
-      <p><code>Python</code> <code>WSGI</code> <code>SQLite</code> <code>REST API</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mil1n/Checkers">Checkers Grandmaster</a></h3>
-      <p>Explore why the engine prefers a move. A Web Worker runs the alpha-beta search so the board stays responsive.</p>
-      <p><code>JavaScript</code> <code>Game engine</code> <code>Web Worker</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mil1n/SAM">Steam Achievement Manager</a></h3>
-      <p>My Windows adaptation of Rick Gibbed’s open-source project, with expanded documentation and automated releases.</p>
-      <p><code>C#</code> <code>.NET</code> <code>Windows</code> <code>GitHub Actions</code></p>
-    </td>
-  </tr>
-</table>
+<details>
+<summary><strong>How these projects work</strong></summary>
 
-**More experiments** · [WeatherPulse](https://github.com/Mil1n/Weather-Pulse) · [Chess Prime](https://github.com/Mil1n/Chess) · [Smart Calculator](https://github.com/Mil1n/Calculator) · [Private Social Network](https://github.com/Mil1n/Social-Network)
+- [Checkers Grandmaster](https://github.com/Mil1n/Checkers) runs its alpha-beta search in a Web Worker. The board stays responsive while the engine thinks.
+- [Mini Blog / Notes](https://github.com/Mil1n/Mini-Blog-Notes) uses optimistic updates so you can keep writing while the Express API saves your changes. Drafts and tags keep unfinished posts organized.
+- [URL Shortener](https://github.com/Mil1n/URL-Shortener) lets one short link send visitors to different destinations. SQLite tracks the split and webhooks report clicks.
+- [Steam Achievement Manager](https://github.com/Mil1n/SAM) is my Windows adaptation of Rick Gibbed’s open-source project. GitHub Actions automates releases.
 
-## What I’m working on
+</details>
 
-I’m taking my prototypes further with automated tests, accessible interfaces, and live demos. On the backend, I’m digging deeper into authentication, databases, and deployment.
+**Side quests** · [WeatherPulse](https://github.com/Mil1n/Weather-Pulse) · [Chess Prime](https://github.com/Mil1n/Chess) · [Smart Calculator](https://github.com/Mil1n/Calculator) · [Private Social Network](https://github.com/Mil1n/Social-Network)
 
-**My toolkit** · TypeScript, JavaScript, Python, C# · React, Zustand, Tailwind CSS · Node.js, Express, Prisma, SQLite · Vitest, GitHub Actions
+<a name="bonus-stage"></a>
 
-## Let’s talk
+![Russian checkers puzzle. White to move. Can A on f4 or B on b2 capture all three pink pieces on c3, e5 and g5 in one turn?](./assets/bonus-stage.svg)
 
-Got a game mechanic to try or feedback on a project? [Send me a message](https://t.me/themil1n).
+<details>
+<summary><kbd>A</kbd> &nbsp; Start on <strong>f4</strong></summary>
 
-Можно и по-русски. Буду рад обсудить идею или сделать что-нибудь вместе.
+You can jump to **d6** or **h6**, but either route stops after one capture. Try starting farther away.
+
+</details>
+
+<details>
+<summary><kbd>B</kbd> &nbsp; Start on <strong>b2</strong></summary>
+
+**You got it!** Jump from **b2** to **d4**, then **f6**, then back to **h4**. In Russian checkers, even an uncrowned piece can capture backwards.
+
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/triple-jump.svg#still">
+    <img src="./assets/triple-jump.svg" alt="Solution. The white piece from b2 takes c3, e5 and g5, landing on h4.">
+  </picture>
+</p>
+
+[Explore the engine](https://github.com/Mil1n/Checkers)
+
+</details>
+
+---
+
+Got a position that could stump my engine? [Send it on Telegram](https://t.me/themil1n). Можно и по-русски.
