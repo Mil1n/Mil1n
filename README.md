@@ -6,7 +6,12 @@
 </p>
 
 <p align="center">
-  <strong>Hey, I’m Artem.</strong> I build web apps, Windows tools, and a checkers engine that explains its moves.
+  <strong>Hey, I’m Artem.</strong> I build practical web apps, browser games, Windows utilities and personal automation tools.
+</p>
+
+<p align="center">
+  <a href="https://mil1n.github.io/"><strong>◈ Explore MIL1N OS</strong></a> &nbsp;·&nbsp;
+  <a href="https://mil1n.github.io/desktop/">Launch the web desktop ↗</a>
 </p>
 
 <p align="center">
@@ -27,7 +32,7 @@
   <a href="https://github.com/Mil1n/URL-Shortener"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/links.svg#still">
     <img width="48%" src="./assets/links.svg" alt="URL Shortener — Python and SQLite API for links and analytics"></picture></a>&nbsp;
-  <a href="https://github.com/Mil1n/SAM"><picture>
+  <a href="https://github.com/Mil1n/Steam-Achievement-Manager"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sam.svg#still">
     <img width="48%" src="./assets/sam.svg" alt="Steam Achievement Manager — C# and .NET for Windows"></picture></a>
 </p>
@@ -38,9 +43,23 @@
 - [Checkers Grandmaster](https://github.com/Mil1n/Checkers) runs its alpha-beta search in a Web Worker. The board stays responsive while the engine thinks.
 - [Mini Blog / Notes](https://github.com/Mil1n/Mini-Blog-Notes) uses optimistic updates so you can keep writing while the Express API saves your changes. Drafts and tags keep unfinished posts organized.
 - [URL Shortener](https://github.com/Mil1n/URL-Shortener) lets one short link send visitors to different destinations. SQLite tracks the split and webhooks report clicks.
-- [Steam Achievement Manager](https://github.com/Mil1n/SAM) is my Windows adaptation of Rick Gibbed’s open-source project. GitHub Actions automates releases.
+- [Steam Achievement Manager](https://github.com/Mil1n/Steam-Achievement-Manager) is my Windows adaptation of Rick Gibbed’s open-source project. GitHub Actions automates releases.
 
 </details>
+
+## MIL1N OS / Live project library
+
+My public browser apps live in one connected workspace. The launcher includes a project catalog, a web desktop, local workspaces, notifications, a text-file drive and a version center. The catalog can discover new public repositories, while deployed apps follow verified builds.
+
+| Explore | What you can do |
+| --- | --- |
+| [Desktop](https://mil1n.github.io/desktop/) | Launch apps, pin shortcuts, organize workspaces |
+| [WeatherPulse PRO](https://mil1n.github.io/apps/weather/) | Interactive forecasts, weather planning and local forecast cache |
+| [MilinPass](https://mil1n.github.io/apps/password/) | Generate passwords, tokens and local encrypted history backups |
+| [Radio Online](https://mil1n.github.io/apps/radio/) | Explore radio stations and organize your favorites |
+| [Update center](https://mil1n.github.io/#updates) | Compare published versions with public source commits |
+
+No account is required for the local web desktop. Public app code and licensing information remain in their individual repositories.
 
 **Side quests** · [WeatherPulse](https://github.com/Mil1n/Weather-Pulse) · [Chess Prime](https://github.com/Mil1n/Chess) · [Smart Calculator](https://github.com/Mil1n/Calculator) · [Private Social Network](https://github.com/Mil1n/Social-Network)
 
