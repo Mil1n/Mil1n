@@ -61,6 +61,25 @@ My public browser apps live in one connected workspace. The launcher includes a 
 
 No account is required for the local web desktop. Public app code and licensing information remain in their individual repositories.
 
+## Recent public activity
+
+The showcase below updates from public repository metadata. No private repositories are included; the full launcher and update center remain the source of truth for live app releases.
+
+<!-- showcase:start -->
+| Public repository | Language | Last push (UTC) |
+| --- | --- | --- |
+| [Habit-Tracker](https://github.com/Mil1n/Habit-Tracker) | TypeScript | 2026-12-28 |
+| [captcha](https://github.com/Mil1n/captcha) | HTML | 2026-12-28 |
+| [Password-Generator](https://github.com/Mil1n/Password-Generator) | JavaScript | 2026-12-28 |
+| [Global-Converter](https://github.com/Mil1n/Global-Converter) | JavaScript | 2026-12-28 |
+| [Calculator-BMI](https://github.com/Mil1n/Calculator-BMI) | JavaScript | 2026-12-28 |
+| [Dummy-Site](https://github.com/Mil1n/Dummy-Site) | HTML | 2026-12-28 |
+| [To-Do](https://github.com/Mil1n/To-Do) | JavaScript | 2026-12-28 |
+| [backend-project-lvl1](https://github.com/Mil1n/backend-project-lvl1) | — | 2026-12-28 |
+
+[All public projects, sorted by activity](https://github.com/Mil1n?tab=repositories&type=public&sort=updated) · [Live app catalog](https://mil1n.github.io/)
+<!-- showcase:end -->
+
 **Side quests** · [WeatherPulse](https://github.com/Mil1n/Weather-Pulse) · [Chess Prime](https://github.com/Mil1n/Chess) · [Smart Calculator](https://github.com/Mil1n/Calculator) · [Private Social Network](https://github.com/Mil1n/Social-Network)
 
 <a name="bonus-stage"></a>
