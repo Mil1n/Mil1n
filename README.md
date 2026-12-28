@@ -80,14 +80,14 @@ The showcase below updates from public repository metadata. No private repositor
 <!-- showcase:start -->
 | Public repository | Language | Last push (UTC) |
 | --- | --- | --- |
+| [MAISON-ROYALE](https://github.com/Mil1n/MAISON-ROYALE) | HTML | 2026-12-28 |
 | [Habit-Tracker](https://github.com/Mil1n/Habit-Tracker) | TypeScript | 2026-12-28 |
-| [captcha](https://github.com/Mil1n/captcha) | HTML | 2026-12-28 |
-| [Password-Generator](https://github.com/Mil1n/Password-Generator) | JavaScript | 2026-12-28 |
-| [Global-Converter](https://github.com/Mil1n/Global-Converter) | JavaScript | 2026-12-28 |
-| [Calculator-BMI](https://github.com/Mil1n/Calculator-BMI) | JavaScript | 2026-12-28 |
-| [Dummy-Site](https://github.com/Mil1n/Dummy-Site) | HTML | 2026-12-28 |
-| [To-Do](https://github.com/Mil1n/To-Do) | JavaScript | 2026-12-28 |
-| [backend-project-lvl1](https://github.com/Mil1n/backend-project-lvl1) | — | 2026-12-28 |
+| [mil1n.github.io](https://github.com/Mil1n/mil1n.github.io) | JavaScript | 2026-12-28 |
+| [Telegram-Media-Downloader](https://github.com/Mil1n/Telegram-Media-Downloader) | Python | 2026-12-28 |
+| [Steam-Achievement-Manager](https://github.com/Mil1n/Steam-Achievement-Manager) | C# | 2026-12-28 |
+| [Win10Tweaker](https://github.com/Mil1n/Win10Tweaker) | Python | 2026-12-28 |
+| [Win11Tweaker](https://github.com/Mil1n/Win11Tweaker) | Python | 2026-12-28 |
+| [Dummy-Site](https://github.com/Mil1n/Dummy-Site) | Python | 2026-12-28 |
 
 [All public projects, sorted by activity](https://github.com/Mil1n?tab=repositories&type=public&sort=updated) · [Live app catalog](https://mil1n.github.io/)
 <!-- showcase:end -->
