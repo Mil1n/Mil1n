@@ -63,6 +63,14 @@ My public browser apps live in one connected workspace. The launcher includes a 
 | [Chess Prime](https://mil1n.github.io/apps/chess/) | Play chess, analyze completed games and train in Grandmaster Academy |
 | [Update center](https://mil1n.github.io/#updates) | Compare published versions with public source commits |
 
+<p align="center">
+  <a href="https://mil1n.github.io/desktop/"><img width="100%" src="https://raw.githubusercontent.com/Mil1n/mil1n.github.io/master/docs/desktop.webp" alt="MIL1N OS web desktop with real app shortcuts, widgets and Dock"></a>
+</p>
+<p align="center">
+  <a href="https://mil1n.github.io/#catalog"><img width="100%" src="https://raw.githubusercontent.com/Mil1n/mil1n.github.io/master/docs/catalog.webp" alt="MIL1N OS real project catalog with interactive filters and launch buttons"></a>
+</p>
+<p align="center"><sub>Actual screenshots of the web workspace and project catalog. <a href="https://mil1n.github.io/">Open the live hub ↗</a></sub></p>
+
 No account is required for the local web desktop. Local profiles, saves and virtual Drive files belong to the current browser; logging into GitHub does not sync them. Server-backed features, including online multiplayer and accounts, require the corresponding backend. Public app code and licensing information remain in the individual repositories.
 
 ## Recent public activity
