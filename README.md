@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong>Hey, I’m Artem.</strong> I build practical web apps, browser games, Windows utilities and personal automation tools.
+  <strong>Hey, I’m Artem.</strong> I build practical web apps, browser games, Windows utilities and personal automation tools — all connected through MIL1N OS.
 </p>
 
 <p align="center">
@@ -41,25 +41,29 @@
 <summary><strong>How these projects work</strong></summary>
 
 - [Checkers Grandmaster](https://github.com/Mil1n/Checkers) runs its alpha-beta search in a Web Worker. The board stays responsive while the engine thinks.
-- [Mini Blog / Notes](https://github.com/Mil1n/Mini-Blog-Notes) uses optimistic updates so you can keep writing while the Express API saves your changes. Drafts and tags keep unfinished posts organized.
-- [URL Shortener](https://github.com/Mil1n/URL-Shortener) lets one short link send visitors to different destinations. SQLite tracks the split and webhooks report clicks.
+- [Mini Blog / Notes](https://github.com/Mil1n/Mini-Blog-Notes) is a notes and publishing workspace with Markdown, tagging, drafts and an Express API.
+- [LinkOS · Link Studio](https://github.com/Mil1n/URL-Shortener) organizes links into folders and offers direct QR cards, aggregate analytics, and local server-side management.
 - [Steam Achievement Manager](https://github.com/Mil1n/Steam-Achievement-Manager) is my Windows adaptation of Rick Gibbed’s open-source project. GitHub Actions automates releases.
 
 </details>
 
 ## MIL1N OS / Live project library
 
-My public browser apps live in one connected workspace. The launcher includes a project catalog, a web desktop, local workspaces, notifications, a text-file drive and a version center. The catalog can discover new public repositories, while deployed apps follow verified builds.
+My public browser apps live in one connected workspace. The launcher includes a project catalog, a web desktop, local workspaces, notifications, a virtual text-file drive, a coding studio, a game center and a version center. New public repositories can appear in the catalog; playable snapshots are published from verified public source builds.
 
 | Explore | What you can do |
 | --- | --- |
 | [Desktop](https://mil1n.github.io/desktop/) | Launch apps, pin shortcuts, organize workspaces |
-| [WeatherPulse PRO](https://mil1n.github.io/apps/weather/) | Interactive forecasts, weather planning and local forecast cache |
-| [MilinPass](https://mil1n.github.io/apps/password/) | Generate passwords, tokens and local encrypted history backups |
-| [Radio Online](https://mil1n.github.io/apps/radio/) | Explore radio stations and organize your favorites |
+| [Math Studio](https://mil1n.github.io/apps/calculator/) | Calculator, graphs, engineering and statistics tools |
+| [WeatherPulse](https://mil1n.github.io/apps/weather/) | Forecasts, weather planning and local forecast cache |
+| [MilinPass](https://mil1n.github.io/apps/password/) | Generate passwords, tokens, aliases and work with local security tools |
+| [Task Studio](https://mil1n.github.io/apps/todo/) | Projects, task boards, weekly planning and templates |
+| [Radio Studio](https://mil1n.github.io/apps/radio/) | Explore stations and organize your local radio library |
+| [Echo Arena: Paradox](https://mil1n.github.io/apps/echo-arena/) | Survival arena with echoes, bosses, challenges and route replays |
+| [Chess Prime](https://mil1n.github.io/apps/chess/) | Play chess, analyze completed games and train in Grandmaster Academy |
 | [Update center](https://mil1n.github.io/#updates) | Compare published versions with public source commits |
 
-No account is required for the local web desktop. Public app code and licensing information remain in their individual repositories.
+No account is required for the local web desktop. Local profiles, saves and virtual Drive files belong to the current browser; logging into GitHub does not sync them. Server-backed features, including online multiplayer and accounts, require the corresponding backend. Public app code and licensing information remain in the individual repositories.
 
 ## Recent public activity
 
@@ -80,7 +84,7 @@ The showcase below updates from public repository metadata. No private repositor
 [All public projects, sorted by activity](https://github.com/Mil1n?tab=repositories&type=public&sort=updated) · [Live app catalog](https://mil1n.github.io/)
 <!-- showcase:end -->
 
-**Side quests** · [WeatherPulse](https://github.com/Mil1n/Weather-Pulse) · [Chess Prime](https://github.com/Mil1n/Chess) · [Smart Calculator](https://github.com/Mil1n/Calculator) · [Private Social Network](https://github.com/Mil1n/Social-Network)
+**Side quests** · [WeatherPulse](https://github.com/Mil1n/Weather-Pulse) · [Chess Prime](https://github.com/Mil1n/Chess) · [Smart Calculator](https://github.com/Mil1n/Calculator) · [MIL1N Connect](https://github.com/Mil1n/Social-Network)
 
 <a name="bonus-stage"></a>
 
