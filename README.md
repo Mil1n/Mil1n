@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-district/android-reimagined.svg#still">
-    <img width="100%" src="./assets/neon-district/android-reimagined.svg" alt="MIL1N Night District — animated skyline traffic, orbit and expressive character, redesigned Android in a graphite cyberpunk jacket with reactive eyes, headset and typing hands at the laptop and the MIL1N OS command shell. Artem, full-stack developer and creator of MIL1N OS.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-district/android-proportioned.svg#still">
+    <img width="100%" src="./assets/neon-district/android-proportioned.svg" alt="MIL1N Night District — animated skyline traffic, orbit and expressive character, redesigned Android in a graphite cyberpunk jacket with reactive eyes, headset and typing hands at the laptop and the MIL1N OS command shell. Artem, full-stack developer and creator of MIL1N OS.">
   </picture>
 </p>
 
