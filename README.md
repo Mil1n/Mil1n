@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-district/hero.svg#still">
-    <img width="100%" src="./assets/neon-district/hero.svg" alt="MIL1N Night District — animated neon skyline and orbital gate, fox at his laptop and the MIL1N OS command shell. Artem, full-stack developer and creator of MIL1N OS.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-district/wolf.svg#still">
+    <img width="100%" src="./assets/neon-district/wolf.svg" alt="MIL1N Night District — animated neon skyline and orbital gate, Cyber Wolf at the laptop and the MIL1N OS command shell. Artem, full-stack developer and creator of MIL1N OS.">
   </picture>
 </p>
 
@@ -151,5 +151,5 @@ You can jump to **d6** or **h6**, but either route stops after one capture. Try 
 <p align="center">
   <strong>Have an idea or a challenge?</strong><br>
   <a href="https://t.me/themil1n">Telegram · @themil1n</a> &nbsp;|&nbsp; <a href="https://mil1n.github.io/">mil1n.github.io</a><br>
-  <sub>Можно и по-русски. · <a href="https://github.com/Mil1n/Mil1n/tree/archive/night-shift">Night Shift archive</a> · <a href="https://github.com/Mil1n/Mil1n/blob/0565c807ef6134ee47a6736566b84bef4ee66c03/README.md">OS Dashboard archive</a></sub>
+  <sub>Можно и по-русски. · <a href="https://github.com/Mil1n/Mil1n/tree/archive/night-shift">Night Shift archive</a> · <a href="https://github.com/Mil1n/Mil1n/blob/6a451baf5686d56f2ae5d9b9624e81ccc82b9933/README.md">Night District (fox)</a> · <a href="https://github.com/Mil1n/Mil1n/tree/design/cyber-wolf">Cyber Wolf</a> · <a href="https://github.com/Mil1n/Mil1n/tree/design/android">Android</a> · <a href="https://github.com/Mil1n/Mil1n/blob/0565c807ef6134ee47a6736566b84bef4ee66c03/README.md">OS Dashboard archive</a></sub>
 </p>
