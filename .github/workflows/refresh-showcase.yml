@@ -2,7 +2,13 @@ name: Refresh public showcase
 on:
   workflow_dispatch:
   schedule:
-    - cron: '35 7 * * *'
+    - cron: '17 */2 * * *'
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/refresh-showcase.yml'
+      - 'scripts/refresh-showcase.mjs'
+      - 'scripts/refresh-showcase.test.mjs'
 permissions:
   contents: write
 concurrency:
@@ -19,6 +25,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: node --test scripts/refresh-showcase.test.mjs
       - run: node scripts/refresh-showcase.mjs
       - name: Commit only when the public showcase changed
         run: |

@@ -22,7 +22,7 @@
 ## 01 / Choose your district
 
 <p align="center">
-  <a href="https://github.com/Mil1n/Checkers"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/checkers.svg#still"><img width="48%" src="./assets/checkers.svg" alt="Checkers Grandmaster — Russian checkers engine"></picture></a>
+  <a href="https://github.com/Mil1n/3D-Game-Vector"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-district/vector.svg#still"><img width="48%" src="./assets/neon-district/vector.svg" alt="VECTOR//NULL — 3D procedural sci-fi arena game with Three.js and Cannon-es"></picture></a>
   <a href="https://github.com/Mil1n/Mini-Blog-Notes"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/notes.svg#still"><img width="48%" src="./assets/notes.svg" alt="Mini Blog / Notes — notes and publishing"></picture></a>
 </p>
 <p align="center">
@@ -38,7 +38,7 @@
 <summary><strong>What’s under the hood?</strong></summary>
 
 - [MIL1N Dev Center](https://github.com/Mil1n/Dev-Center) brings project boards, public repository information and a development workflow into one interface.
-- [Checkers Grandmaster](https://github.com/Mil1n/Checkers) runs its alpha-beta search in a Web Worker, keeping the board responsive while the engine thinks.
+- [VECTOR//NULL](https://github.com/Mil1n/3D-Game-Vector) is a procedural sci-fi first-person arena game with Three.js rendering, Cannon-es physics, multiple modes and configurable graphics.
 - [Milo Intelligence](https://github.com/Mil1n/Chat-Bot) is a local-first assistant workspace with optional connected model support; it does not pretend the local mode is a live AI model.
 - [Mini Blog / Notes](https://github.com/Mil1n/Mini-Blog-Notes) is a notes and publishing workspace with Markdown, tagging, drafts and an Express API.
 - [LinkOS · Link Studio](https://github.com/Mil1n/URL-Shortener) organizes links into folders and offers direct QR cards, aggregate analytics, and local server-side management.
@@ -48,7 +48,7 @@ Individual repositories retain their own licenses and attribution; my modificati
 
 </details>
 
-**Other builds:** [WeatherPulse](https://github.com/Mil1n/Weather-Pulse) · [Chess Prime](https://github.com/Mil1n/Chess) · [Math Studio](https://github.com/Mil1n/Calculator) · [VECTOR//NULL](https://github.com/Mil1n/3D-Game-Vector) · [MIL1N Connect](https://github.com/Mil1n/Social-Network)
+**Other builds:** [WeatherPulse](https://github.com/Mil1n/Weather-Pulse) · [Chess Prime](https://github.com/Mil1n/Chess) · [Math Studio](https://github.com/Mil1n/Calculator) · [Checkers Grandmaster](https://github.com/Mil1n/Checkers) · [MIL1N Connect](https://github.com/Mil1n/Social-Network)
 
 ## 02 / Enter the workspace
 
@@ -100,19 +100,19 @@ I like tools that solve real problems, responsive interfaces, local-first workfl
 
 ## 04 / Transmission log
 
-The showcase updates from public repository metadata. The [live catalog](https://mil1n.github.io/) and [update center](https://mil1n.github.io/#updates) show the evolving library and published builds.
+The transmission log is refreshed automatically by GitHub Actions every two hours (scheduled runs may be delayed). Last push times are shown in UTC. The [live catalog](https://mil1n.github.io/) and [update center](https://mil1n.github.io/#updates) show the evolving library and published builds.
 
 <!-- showcase:start -->
 | Public repository | Language | Last push (UTC) |
 | --- | --- | --- |
-| [mil1n.github.io](https://github.com/Mil1n/mil1n.github.io) | JavaScript | 2026-12-28 |
-| [Radio-Online](https://github.com/Mil1n/Radio-Online) | JavaScript | 2026-12-28 |
-| [MAISON-ROYALE](https://github.com/Mil1n/MAISON-ROYALE) | HTML | 2026-12-28 |
-| [STALZONE-Market](https://github.com/Mil1n/STALZONE-Market) | Python | 2026-12-28 |
-| [Chat-Bot](https://github.com/Mil1n/Chat-Bot) | JavaScript | 2026-12-28 |
-| [3D-Game-Vector](https://github.com/Mil1n/3D-Game-Vector) | JavaScript | 2026-12-28 |
-| [Dev-Center](https://github.com/Mil1n/Dev-Center) | JavaScript | 2026-12-28 |
-| [Habit-Tracker](https://github.com/Mil1n/Habit-Tracker) | TypeScript | 2026-12-28 |
+| [mil1n.github.io](https://github.com/Mil1n/mil1n.github.io) | JavaScript | 2026-12-29 10:50 |
+| [STALZONE-Market](https://github.com/Mil1n/STALZONE-Market) | Python | 2026-12-29 02:59 |
+| [Radio-Online](https://github.com/Mil1n/Radio-Online) | JavaScript | 2026-12-28 20:42 |
+| [MAISON-ROYALE](https://github.com/Mil1n/MAISON-ROYALE) | HTML | 2026-12-28 20:39 |
+| [Chat-Bot](https://github.com/Mil1n/Chat-Bot) | JavaScript | 2026-12-28 20:04 |
+| [3D-Game-Vector](https://github.com/Mil1n/3D-Game-Vector) | JavaScript | 2026-12-28 19:38 |
+| [Dev-Center](https://github.com/Mil1n/Dev-Center) | JavaScript | 2026-12-28 18:19 |
+| [Habit-Tracker](https://github.com/Mil1n/Habit-Tracker) | TypeScript | 2026-12-28 15:48 |
 
 [All public projects, sorted by activity](https://github.com/Mil1n?tab=repositories&type=public&sort=updated) · [Live app catalog](https://mil1n.github.io/)
 <!-- showcase:end -->

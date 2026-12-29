@@ -10,14 +10,14 @@ const escape = text => String(text ?? '').replace(/[&<>|\\\[\]_`]/g, c => ({
 })[c]).replace(/[\r\n]+/g,' ').slice(0,200);
 
 export function renderPublicActivity(repos) {
-  const active = repos.filter(r => r?.owner?.login === owner && r.visibility === 'public' &&
+  const active = repos.filter(r => r?.owner?.login === owner && r.visibility === 'public' && r.private !== true &&
     !r.archived && validName.test(r.name) && r.name !== owner && Number.isFinite(Date.parse(r.pushed_at)));
   active.sort((a,b) => Date.parse(b.pushed_at) - Date.parse(a.pushed_at) || a.name.localeCompare(b.name));
   const recent = active.slice(0,8);
   const links = '[All public projects, sorted by activity](https://github.com/Mil1n?tab=repositories&type=public&sort=updated) · [Live app catalog](https://mil1n.github.io/)';
   if (!recent.length) return links;
   return '| Public repository | Language | Last push (UTC) |\n| --- | --- | --- |\n' +
-    recent.map(r => '| [' + escape(r.name) + '](https://github.com/' + owner + '/' + encodeURIComponent(r.name) + ') | ' + escape(r.language || '—') + ' | ' + new Date(r.pushed_at).toISOString().slice(0,10) + ' |').join('\n') + '\n\n' + links;
+    recent.map(r => '| [' + escape(r.name) + '](https://github.com/' + owner + '/' + encodeURIComponent(r.name) + ') | ' + escape(r.language || '—') + ' | ' + new Date(r.pushed_at).toISOString().slice(0,16).replace('T',' ') + ' |').join('\n') + '\n\n' + links;
 }
 
 export function updateReadme(source, repos) {
