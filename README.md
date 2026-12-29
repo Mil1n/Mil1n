@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-district/android-animated.svg#still">
-    <img width="100%" src="./assets/neon-district/android-animated.svg" alt="MIL1N Night District — animated skyline traffic, orbit and expressive character, Android at the laptop and the MIL1N OS command shell. Artem, full-stack developer and creator of MIL1N OS.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-district/android-night-runner.svg#still">
+    <img width="100%" src="./assets/neon-district/android-night-runner.svg" alt="MIL1N Night District — animated skyline traffic, orbit and expressive character, Night Runner android with angular animated visor at the laptop and the MIL1N OS command shell. Artem, full-stack developer and creator of MIL1N OS.">
   </picture>
 </p>
 
