@@ -1,31 +1,58 @@
 <p align="center">
-  <img src="./assets/os-profile/cover.svg" width="100%" alt="Artem / MIL1N — Developer workspace. Navy and mint MIL1N OS interface with a geometric fox mascot.">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-district/hero.svg#still">
+    <img width="100%" src="./assets/neon-district/hero.svg" alt="MIL1N Night District — animated neon skyline and orbital gate, fox at his laptop and the MIL1N OS command shell. Artem, full-stack developer and creator of MIL1N OS.">
+  </picture>
 </p>
 
 <p align="center">
-  <strong>Hey, I’m Artem (Mil1n).</strong><br>
-  I build practical web apps, browser games, Windows utilities and personal automation tools.<br>
-  Everything comes together in my browser-based workspace, <strong>MIL1N OS</strong>.
+  <strong>Hey, I’m Artem.</strong> I build practical web apps, games, Windows utilities and personal automation tools.<br>
+  <strong>MIL1N OS</strong> is the universe that brings them all together.
 </p>
 
 <p align="center">
-  <a href="https://mil1n.github.io/desktop/"><img width="32%" src="./assets/os-profile/launch.svg" alt="Launch MIL1N OS"></a>
-  <a href="https://github.com/Mil1n?tab=repositories"><img width="32%" src="./assets/os-profile/repos.svg" alt="Explore public repositories"></a>
-  <a href="https://t.me/themil1n"><img width="32%" src="./assets/os-profile/contact.svg" alt="Contact Artem on Telegram"></a>
+  <a href="https://mil1n.github.io/desktop/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-district/launch.svg#still"><img width="32%" src="./assets/neon-district/launch.svg" alt="Launch MIL1N OS"></picture></a>
+  <a href="https://github.com/Mil1n?tab=repositories"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-district/repos.svg#still"><img width="32%" src="./assets/neon-district/repos.svg" alt="Explore public projects"></picture></a>
+  <a href="https://t.me/themil1n"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-district/contact.svg#still"><img width="32%" src="./assets/neon-district/contact.svg" alt="Contact Artem on Telegram"></picture></a>
 </p>
+<p align="center">
+  <a href="https://mil1n.github.io/">Project Hub</a> · <a href="https://mil1n.github.io/#updates">Update Center</a> · <a href="#user-content-bonus-stage">Bonus Stage</a>
+</p>
+
+## 01 / Choose your district
 
 <p align="center">
-  <a href="https://mil1n.github.io/"><strong>Project Hub</strong></a> &nbsp;·&nbsp;
-  <a href="https://mil1n.github.io/desktop/">Desktop</a> &nbsp;·&nbsp;
-  <a href="https://mil1n.github.io/#updates">Update Center</a> &nbsp;·&nbsp;
-  <a href="#user-content-bonus-stage">Bonus Stage</a>
+  <a href="https://github.com/Mil1n/Checkers"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/checkers.svg#still"><img width="48%" src="./assets/checkers.svg" alt="Checkers Grandmaster — Russian checkers engine"></picture></a>
+  <a href="https://github.com/Mil1n/Mini-Blog-Notes"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/notes.svg#still"><img width="48%" src="./assets/notes.svg" alt="Mini Blog / Notes — notes and publishing"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Mil1n/URL-Shortener"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/links.svg#still"><img width="48%" src="./assets/links.svg" alt="LinkOS — short links, QR and analytics"></picture></a>
+  <a href="https://github.com/Mil1n/Steam-Achievement-Manager"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/sam.svg#still"><img width="48%" src="./assets/sam.svg" alt="Steam Achievement Manager — Windows adaptation"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Mil1n/Dev-Center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-district/dev.svg#still"><img width="48%" src="./assets/neon-district/dev.svg" alt="MIL1N Dev Center — project boards and GitHub dashboard"></picture></a>
+  <a href="https://github.com/Mil1n/Chat-Bot"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-district/milo.svg#still"><img width="48%" src="./assets/neon-district/milo.svg" alt="Milo Intelligence — local-first assistant workspace"></picture></a>
 </p>
 
----
+<details>
+<summary><strong>What’s under the hood?</strong></summary>
 
-## ◈ MIL1N OS / My digital workspace
+- [MIL1N Dev Center](https://github.com/Mil1n/Dev-Center) brings project boards, public repository information and a development workflow into one interface.
+- [Checkers Grandmaster](https://github.com/Mil1n/Checkers) runs its alpha-beta search in a Web Worker, keeping the board responsive while the engine thinks.
+- [Milo Intelligence](https://github.com/Mil1n/Chat-Bot) is a local-first assistant workspace with optional connected model support; it does not pretend the local mode is a live AI model.
+- [Mini Blog / Notes](https://github.com/Mil1n/Mini-Blog-Notes) is a notes and publishing workspace with Markdown, tagging, drafts and an Express API.
+- [LinkOS · Link Studio](https://github.com/Mil1n/URL-Shortener) organizes links into folders and offers direct QR cards, aggregate analytics, and local server-side management.
+- [Steam Achievement Manager](https://github.com/Mil1n/Steam-Achievement-Manager) is my Windows adaptation of Rick Gibbed’s open-source project. GitHub Actions automates releases.
 
-**Build. Play. Work. Create.**
+Individual repositories retain their own licenses and attribution; my modifications do not change the rights of original third-party projects.
+
+</details>
+
+**Other builds:** [WeatherPulse](https://github.com/Mil1n/Weather-Pulse) · [Chess Prime](https://github.com/Mil1n/Chess) · [Math Studio](https://github.com/Mil1n/Calculator) · [VECTOR//NULL](https://github.com/Mil1n/3D-Game-Vector) · [MIL1N Connect](https://github.com/Mil1n/Social-Network)
+
+## 02 / Enter the workspace
+
+**One desktop. A whole ecosystem.**
 
 A web desktop that brings my public projects together. Open apps in windows, organize workspaces, personalize the desktop, keep virtual files, build workflows, and explore the evolving public catalog.
 
@@ -61,38 +88,7 @@ The desktop is a browser-based, local-first workspace, not a native operating sy
 
 </details>
 
-## ◈ Selected projects
-
-<p align="center">
-  <a href="https://github.com/Mil1n/Dev-Center"><img width="48%" src="./assets/os-profile/dev-center.svg" alt="MIL1N Dev Center — project boards and GitHub dashboard"></a>
-  <a href="https://github.com/Mil1n/Checkers"><img width="48%" src="./assets/os-profile/checkers.svg" alt="Checkers Grandmaster — Russian checkers engine"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/Mil1n/Chat-Bot"><img width="48%" src="./assets/os-profile/milo.svg" alt="Milo Intelligence — local-first assistant workspace"></a>
-  <a href="https://github.com/Mil1n/Mini-Blog-Notes"><img width="48%" src="./assets/os-profile/notes.svg" alt="Mini Blog / Notes — notes and publishing"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/Mil1n/URL-Shortener"><img width="48%" src="./assets/os-profile/linkos.svg" alt="LinkOS — short links, QR and analytics"></a>
-  <a href="https://github.com/Mil1n/Steam-Achievement-Manager"><img width="48%" src="./assets/os-profile/sam.svg" alt="Steam Achievement Manager — Windows adaptation"></a>
-</p>
-
-<details>
-<summary><strong>What’s under the hood?</strong></summary>
-
-- [MIL1N Dev Center](https://github.com/Mil1n/Dev-Center) brings project boards, public repository information and a development workflow into one interface.
-- [Checkers Grandmaster](https://github.com/Mil1n/Checkers) runs its alpha-beta search in a Web Worker, keeping the board responsive while the engine thinks.
-- [Milo Intelligence](https://github.com/Mil1n/Chat-Bot) is a local-first assistant workspace with optional connected model support; it does not pretend the local mode is a live AI model.
-- [Mini Blog / Notes](https://github.com/Mil1n/Mini-Blog-Notes) is a notes and publishing workspace with Markdown, tagging, drafts and an Express API.
-- [LinkOS · Link Studio](https://github.com/Mil1n/URL-Shortener) organizes links into folders and offers direct QR cards, aggregate analytics, and local server-side management.
-- [Steam Achievement Manager](https://github.com/Mil1n/Steam-Achievement-Manager) is my Windows adaptation of Rick Gibbed’s open-source project. GitHub Actions automates releases.
-
-Individual repositories retain their own licenses and attribution; my modifications do not change the rights of original third-party projects.
-
-</details>
-
-**Other builds:** [WeatherPulse](https://github.com/Mil1n/Weather-Pulse) · [Chess Prime](https://github.com/Mil1n/Chess) · [Math Studio](https://github.com/Mil1n/Calculator) · [VECTOR//NULL](https://github.com/Mil1n/3D-Game-Vector) · [MIL1N Connect](https://github.com/Mil1n/Social-Network)
-
-## ◈ Technology / What I work with
+## 03 / Tech loadout
 
 <p align="center">
   <code>JavaScript</code> · <code>TypeScript</code> · <code>Python</code> · <code>C#</code> · <code>HTML</code> · <code>CSS</code>
@@ -102,7 +98,7 @@ Individual repositories retain their own licenses and attribution; my modificati
 
 I like tools that solve real problems, responsive interfaces, local-first workflows, and games that reward curiosity.
 
-## ◈ Recent public activity
+## 04 / Transmission log
 
 The showcase updates from public repository metadata. The [live catalog](https://mil1n.github.io/) and [update center](https://mil1n.github.io/#updates) show the evolving library and published builds.
 
@@ -123,9 +119,9 @@ The showcase updates from public repository metadata. The [live catalog](https:/
 
 <a name="bonus-stage"></a>
 
-## ◈ Bonus stage / Checkers challenge
+## 05 / Bonus stage
 
-![Russian checkers puzzle. White to move. Can A on f4 or B on b2 capture all three pink pieces on c3, e5 and g5 in one turn?](./assets/os-profile/bonus-stage.svg)
+![Russian checkers puzzle. White to move. Can A on f4 or B on b2 capture all three pink pieces on c3, e5 and g5 in one turn?](./assets/bonus-stage.svg)
 
 <details>
 <summary><kbd>A</kbd> &nbsp; Start on <strong>f4</strong></summary>
@@ -141,8 +137,8 @@ You can jump to **d6** or **h6**, but either route stops after one capture. Try 
 
 <p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/os-profile/triple-jump.svg#still">
-    <img src="./assets/os-profile/triple-jump.svg" alt="Solution. The white piece from b2 takes c3, e5 and g5, landing on h4.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/triple-jump.svg#still">
+    <img src="./assets/triple-jump.svg" alt="Solution. The white piece from b2 takes c3, e5 and g5, landing on h4.">
   </picture>
 </p>
 
@@ -155,5 +151,5 @@ You can jump to **d6** or **h6**, but either route stops after one capture. Try 
 <p align="center">
   <strong>Have an idea or a challenge?</strong><br>
   <a href="https://t.me/themil1n">Telegram · @themil1n</a> &nbsp;|&nbsp; <a href="https://mil1n.github.io/">mil1n.github.io</a><br>
-  <sub>Можно и по-русски. · <a href="https://github.com/Mil1n/Mil1n/tree/archive/night-shift">Previous profile design</a></sub>
+  <sub>Можно и по-русски. · <a href="https://github.com/Mil1n/Mil1n/tree/archive/night-shift">Night Shift archive</a> · <a href="https://github.com/Mil1n/Mil1n/blob/0565c807ef6134ee47a6736566b84bef4ee66c03/README.md">OS Dashboard archive</a></sub>
 </p>
