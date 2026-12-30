@@ -105,9 +105,9 @@ The transmission log is refreshed automatically by GitHub Actions every two hour
 <!-- showcase:start -->
 | Public repository | Language | Last push (UTC) |
 | --- | --- | --- |
-| [STALZONE-Market](https://github.com/Mil1n/STALZONE-Market) | Python | 2026-12-29 20:07 |
+| [STALZONE-Market](https://github.com/Mil1n/STALZONE-Market) | Python | 2026-12-30 07:35 |
+| [mil1n.github.io](https://github.com/Mil1n/mil1n.github.io) | JavaScript | 2026-12-30 06:12 |
 | [Dev-Center](https://github.com/Mil1n/Dev-Center) | JavaScript | 2026-12-29 11:41 |
-| [mil1n.github.io](https://github.com/Mil1n/mil1n.github.io) | JavaScript | 2026-12-29 10:50 |
 | [Radio-Online](https://github.com/Mil1n/Radio-Online) | JavaScript | 2026-12-28 20:42 |
 | [MAISON-ROYALE](https://github.com/Mil1n/MAISON-ROYALE) | HTML | 2026-12-28 20:39 |
 | [Chat-Bot](https://github.com/Mil1n/Chat-Bot) | JavaScript | 2026-12-28 20:04 |
