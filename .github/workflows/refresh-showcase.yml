@@ -26,7 +26,10 @@ jobs:
         with:
           node-version: '22'
       - run: node --test scripts/refresh-showcase.test.mjs
-      - run: node scripts/refresh-showcase.mjs
+      - name: Fetch and render only the public repository showcase
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/refresh-showcase.mjs
       - name: Commit only when the public showcase changed
         run: |
           if git diff --quiet -- README.md; then exit 0; fi

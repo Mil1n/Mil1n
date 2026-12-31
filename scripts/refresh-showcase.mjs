@@ -10,7 +10,7 @@ const escape = text => String(text ?? '').replace(/[&<>|\\\[\]_`]/g, c => ({
 })[c]).replace(/[\r\n]+/g,' ').slice(0,200);
 
 export function renderPublicActivity(repos) {
-  const active = repos.filter(r => r?.owner?.login === owner && r.visibility === 'public' && r.private !== true &&
+  const active = repos.filter(r => r?.owner?.login === owner && r.visibility === 'public' && r.private === false &&
     !r.archived && validName.test(r.name) && r.name !== owner && Number.isFinite(Date.parse(r.pushed_at)));
   active.sort((a,b) => Date.parse(b.pushed_at) - Date.parse(a.pushed_at) || a.name.localeCompare(b.name));
   const recent = active.slice(0,8);
@@ -26,15 +26,26 @@ export function updateReadme(source, repos) {
   return source.slice(0, first + start.length) + '\n' + renderPublicActivity(repos) + '\n' + source.slice(last);
 }
 
-async function listPublic() {
+export async function listPublic({fetchImpl=fetch, token=process.env.GITHUB_TOKEN}={}) {
   const repos = [];
   for (let page=1; page<=10; page++) {
-    // The public endpoint is deliberately unauthenticated. No private repository data.
-    const response = await fetch('https://api.github.com/users/' + owner + '/repos?type=owner&per_page=100&page=' + page, {
-      headers: {Accept:'application/vnd.github+json', 'User-Agent':'Mil1n-public-showcase'},
-      signal: AbortSignal.timeout(15000)
+    // Only the public user-repository endpoint is queried, even with auth.
+    // The built-in, short-lived Actions token lifts the anonymous request limit.
+    const headers = {Accept:'application/vnd.github+json', 'User-Agent':'Mil1n-public-showcase'};
+    if (token) headers.Authorization = 'Bearer ' + token;
+    const response = await fetchImpl('https://api.github.com/users/' + owner + '/repos?type=owner&per_page=100&page=' + page, {
+      headers, redirect:'error', signal: AbortSignal.timeout(15000)
     });
-    if (!response.ok) throw Error('Public API request failed: ' + response.status);
+    if (!response.ok) {
+      // Only numeric rate headers, never the token, body or arbitrary headers.
+      const numberHeader = key => {
+        const value = response.headers.get(key);
+        return /^\d{1,15}$/.test(value ?? '') ? value : 'unknown';
+      };
+      throw Error('Public API request failed: ' + response.status +
+        ' (rate remaining: ' + numberHeader('x-ratelimit-remaining') +
+        ', reset UTC epoch: ' + numberHeader('x-ratelimit-reset') + ')');
+    }
     const rows = await response.json();
     if (!Array.isArray(rows)) throw Error('Unexpected public API response');
     repos.push(...rows);
